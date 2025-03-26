@@ -4,10 +4,14 @@ PGGT is a protoc plugin used to add/replace struct tags on generated protobuf me
 
 The project maintenance and evolution has been embraced by [@ucpr](https://github.com/ucpr), [@mesmerx](https://github.com/mesmerx) and [@Kavuti](https://github.com/Kavuti).
 
+**This is a FORK of the original project [@protoc-gen-gotag](https://github.com/srikrsna/protoc-gen-gotag)**
+
+**This contains additional options PR from another fork [@PramodChaitanyakvv](https://github.com/PramodChaitanyakvv/protoc-gen-gotag)**
+
 Get  it using 
 
 ```
-go install github.com/srikrsna/protoc-gen-gotag@latest
+go install github.com/voiapp/protoc-gen-gotag@latest
 ```
 
 It supports the following features,
@@ -69,14 +73,14 @@ The above command will add two addtional tags (form and db) for each field. The 
 
 Supported transformers:
 
-| Keys                                                     | Action                            | Ex                  | 
+| Keys                                                     | Action                            | Ex                  |
 | -------------------------------------------------------- | --------------------------------- | ------------------- |
 | "lower_snake", "lower_snake_case", "snake", "snake_case" | Make lower  snake case key        | someKey -> some_key |
 | "upper_snake", "upper_snake_case"                        | Make upper snake case key         | someKey -> Some_key |
 | "lower_camel", "lower_camel_case", "camel", "camel_case" | Make lower camel case key         | someKey -> someKey  |
 | "upper_camel", "upper_camel_case"                        | Make upper camel case key         | someKey -> SomeKey  |
 | "dot_notation", "dot", "lower_dot_notation", "lower_dot" | Make lower cased dot notation key | someKey -> some.key |
-| "upper_dot", "upper_dot_notation"                        | Make upper cased dot notation key | someKey -> Some.Key | 
+| "upper_dot", "upper_dot_notation"                        | Make upper cased dot notation key | someKey -> Some.Key |
 
 ## Auto add tag options on field
 
